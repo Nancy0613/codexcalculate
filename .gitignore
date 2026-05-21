@@ -1,0 +1,13 @@
+.env
+.evn
+node_modules/
+.codex/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
